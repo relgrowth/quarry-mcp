@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.thestoryshack/quarry",
+  "title": "Quarry — Fiction Writing & Worldbuilding",
+  "description": "Bring your Quarry worlds into your AI assistant for writing, editing, and worldbuilding.",
+  "websiteUrl": "https://quarry.thestoryshack.com",
+  "version": "3.5.0",
+  "icons": [
+    {
+      "src": "https://quarry.thestoryshack.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.quarry.thestoryshack.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/relgrowth/quarry-mcp",
+    "source": "github"
+  }
+}
